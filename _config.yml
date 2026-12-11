@@ -1,0 +1,10 @@
+title: Julian Feng
+description: Personal website of Julian Feng.
+url: "https://julianjunyuanfeng.github.io"
+baseurl: ""
+
+theme: minima
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
