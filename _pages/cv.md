@@ -9,9 +9,9 @@ redirect_from:
 # and paste the src URL (https://docs.google.com/document/d/e/.../pub?embedded=true).
 # Option 2: Set sharing to "Anyone with the link can view" and use:
 # https://docs.google.com/document/d/<DOC_ID>/preview
-gdoc_embed_url: ""
+gdoc_embed_url: "https://docs.google.com/document/d/e/2PACX-1vQvjU3ny52dmLKLNGGycD_PB4Jgzm3Ms9GGeSQPDZE7j2rBEKFzQSIlKnCtftCwvQEQWp5_wSlaac2j/pub?embedded=true"
 # Optional: link for visitors to open the Google Doc directly in a new tab.
-gdoc_view_url: ""
+gdoc_view_url: "https://docs.google.com/document/d/e/2PACX-1vQvjU3ny52dmLKLNGGycD_PB4Jgzm3Ms9GGeSQPDZE7j2rBEKFzQSIlKnCtftCwvQEQWp5_wSlaac2j/pub"
 # Optional: fallback PDF link (e.g. "/files/cv.pdf").
 pdf_url: ""
 ---
