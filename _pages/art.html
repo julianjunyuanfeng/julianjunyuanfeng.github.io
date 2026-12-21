@@ -4,29 +4,30 @@ title: "Art"
 permalink: /art/
 author_profile: true
 exhibitions:
-  - title: "Solo Exhibition 1"
-    year: ""
-    venue: ""
-    description: ""
-    pdf: "/files/exhibition-1.pdf"
-  - title: "Solo Exhibition 2"
-    year: ""
-    venue: ""
-    description: ""
-    pdf: "/files/exhibition-2.pdf"
-  - title: "Solo Exhibition 3"
-    year: ""
-    venue: ""
-    description: ""
-    pdf: "/files/exhibition-3.pdf"
+  - title: "Bad Physics"
+    year: "2024"
+    venue: "THE SHOPHOUSE"
+    description: "Duo exhibition with Sebastian Burger."
+    pdf: "/files/TSH _BadPhysics_Julian Junyuan Feng.pdf"
+  - title: "Action de Jouissance"
+    year: "2023"
+    venue: "A Better Tomorrow"
+    description: "Solo exhibition, curated by Claire Li (Nov 3 – Dec 3, 2023)."
+    pdf: "/files/JFeng_Action de Jouissance_ABT_np.pdf"
+  - title: "Penny Dreadful"
+    year: "2022"
+    venue: "5–302, 8 Hengshan Rd, Shanghai"
+    description: "Solo exhibition (Sep 29 – Nov 5, 2022)."
+    pdf: "/files/Julian Junyuan Feng_Penny Dreadful_dossier_2022.pdf"
 ---
 
 {% include base_path %}
 
-<p>Selected solo exhibitions.</p>
+<p>Selected exhibitions.</p>
 
 {% for exhibition in page.exhibitions %}
   {% assign pdf_file = site.static_files | where: "path", exhibition.pdf | first %}
+  {% assign pdf_url = exhibition.pdf | replace: ' ', '%20' %}
   <section style="margin: 2rem 0;">
     <h2 style="margin-bottom: 0.25rem;">{{ exhibition.title }}</h2>
     {% assign has_venue = false %}
@@ -46,16 +47,16 @@ exhibitions:
 
     {% if pdf_file %}
       <p style="margin-bottom: 0.5rem;">
-        <a href="{{ base_path }}{{ exhibition.pdf }}" target="_blank" rel="noopener">Open PDF</a>
+        <a href="{{ base_path }}{{ pdf_url }}" target="_blank" rel="noopener">Open PDF</a>
         &nbsp;|&nbsp;
-        <a href="{{ base_path }}{{ exhibition.pdf }}" download>Download PDF</a>
+        <a href="{{ base_path }}{{ pdf_url }}" download>Download PDF</a>
       </p>
       <iframe
-        src="{{ base_path }}{{ exhibition.pdf }}"
+        src="{{ base_path }}{{ pdf_url }}"
         title="{{ exhibition.title }}"
         style="width: 100%; height: 78vh; min-height: 560px; border: 1px solid var(--global-border-color, #d8d8d8); border-radius: 4px;"
         loading="lazy">
-        <p>Your browser does not support inline PDF viewing. <a href="{{ base_path }}{{ exhibition.pdf }}">Download the PDF</a> instead.</p>
+        <p>Your browser does not support inline PDF viewing. <a href="{{ base_path }}{{ pdf_url }}">Download the PDF</a> instead.</p>
       </iframe>
     {% else %}
       <div style="padding: 1.25rem 1.5rem; border: 1px dashed var(--global-border-color, #ccc); border-radius: 4px; color: var(--global-text-color-light, #666);">

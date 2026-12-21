@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Julian Feng"
+title                    : "Julian Junyuan Feng"
 title_separator          : "-"
-name                     : &name "Julian Feng"
-description              : &description "Julian Feng's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+name                     : &name "Julian Junyuan Feng"
+description              : &description "Julian Junyuan Feng's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://julianjunyuanfeng.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -24,13 +24,13 @@ repository               : "julianjunyuanfeng/julianjunyuanfeng.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Julian Feng"
+  name             : "Julian Junyuan Feng"
   pronouns         : # example: "she/her"  
   bio              : "Artist & writer. PhD student in Modern Culture and Media, Brown University."
   location         : # "Earth"
   employer         : "Brown University"
-  uri              : # URL
-  email            : # "none@example.org" 
+  uri              : "https://mcm.brown.edu/people/junyuan-julian-feng"
+  email            : "junyuan_feng[[at]]brown.edu" 
 
   # Academic websites
   academia         : # URL
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "julian-junyuan-feng-03949b71"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -74,7 +74,7 @@ author:
   steam            : # Username
   telegram         : # URL
   tumblr           : # Username
-  twitter          : # Username for X / Twitter
+  twitter          : "junyuanfeng"
   vine             : # Username
   weibo            : # Username
   wikipedia        : # Username
