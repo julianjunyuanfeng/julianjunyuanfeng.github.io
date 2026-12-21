@@ -23,12 +23,12 @@ repository               : "julianjunyuanfeng/julianjunyuanfeng.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "bio-photo.jpg"
   name             : "Julian Junyuan Feng"
   pronouns         : # example: "she/her"  
   bio              : "Artist & writer. PhD student in Modern Culture and Media, Brown University."
   location         : # "Earth"
-  employer         : "Brown University"
+  employer         : # "Brown University" (merged into clickable uri below)
   uri              : "https://mcm.brown.edu/people/junyuan-julian-feng"
   email            : "junyuan_feng[[at]]brown.edu" 
 
