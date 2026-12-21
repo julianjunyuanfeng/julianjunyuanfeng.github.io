@@ -46,17 +46,12 @@ exhibitions:
     {% endif %}
 
     {% if pdf_file %}
-      <p style="margin-bottom: 0.5rem;">
-        <a href="{{ base_path }}{{ pdf_url }}" target="_blank" rel="noopener">Open PDF</a>
-        &nbsp;|&nbsp;
-        <a href="{{ base_path }}{{ pdf_url }}" download>Download PDF</a>
-      </p>
       <iframe
-        src="{{ base_path }}{{ pdf_url }}"
+        src="{{ base_path }}{{ pdf_url }}#toolbar=0&amp;navpanes=0"
         title="{{ exhibition.title }}"
         style="width: 100%; height: 78vh; min-height: 560px; border: 1px solid var(--global-border-color, #d8d8d8); border-radius: 4px;"
         loading="lazy">
-        <p>Your browser does not support inline PDF viewing. <a href="{{ base_path }}{{ pdf_url }}">Download the PDF</a> instead.</p>
+        <p>Your browser does not support inline PDF viewing.</p>
       </iframe>
     {% else %}
       <div style="padding: 1.25rem 1.5rem; border: 1px dashed var(--global-border-color, #ccc); border-radius: 4px; color: var(--global-text-color-light, #666);">
