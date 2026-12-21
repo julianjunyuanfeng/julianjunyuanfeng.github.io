@@ -1,0 +1,66 @@
+---
+layout: single
+title: "Art"
+permalink: /art/
+author_profile: true
+exhibitions:
+  - title: "Solo Exhibition 1"
+    year: ""
+    venue: ""
+    description: ""
+    pdf: "/files/exhibition-1.pdf"
+  - title: "Solo Exhibition 2"
+    year: ""
+    venue: ""
+    description: ""
+    pdf: "/files/exhibition-2.pdf"
+  - title: "Solo Exhibition 3"
+    year: ""
+    venue: ""
+    description: ""
+    pdf: "/files/exhibition-3.pdf"
+---
+
+{% include base_path %}
+
+<p>Selected solo exhibitions.</p>
+
+{% for exhibition in page.exhibitions %}
+  {% assign pdf_file = site.static_files | where: "path", exhibition.pdf | first %}
+  <section style="margin: 2rem 0;">
+    <h2 style="margin-bottom: 0.25rem;">{{ exhibition.title }}</h2>
+    {% assign has_venue = false %}
+    {% if exhibition.venue and exhibition.venue != "" %}{% assign has_venue = true %}{% endif %}
+    {% assign has_year = false %}
+    {% if exhibition.year and exhibition.year != "" %}{% assign has_year = true %}{% endif %}
+    {% if has_venue or has_year %}
+      <p style="margin-top: 0; color: var(--global-text-color-light, #666);">
+        {% if has_venue %}{{ exhibition.venue }}{% endif %}
+        {% if has_venue and has_year %} &middot; {% endif %}
+        {% if has_year %}{{ exhibition.year }}{% endif %}
+      </p>
+    {% endif %}
+    {% if exhibition.description and exhibition.description != "" %}
+      <p>{{ exhibition.description }}</p>
+    {% endif %}
+
+    {% if pdf_file %}
+      <p style="margin-bottom: 0.5rem;">
+        <a href="{{ base_path }}{{ exhibition.pdf }}" target="_blank" rel="noopener">Open PDF</a>
+        &nbsp;|&nbsp;
+        <a href="{{ base_path }}{{ exhibition.pdf }}" download>Download PDF</a>
+      </p>
+      <iframe
+        src="{{ base_path }}{{ exhibition.pdf }}"
+        title="{{ exhibition.title }}"
+        style="width: 100%; height: 78vh; min-height: 560px; border: 1px solid var(--global-border-color, #d8d8d8); border-radius: 4px;"
+        loading="lazy">
+        <p>Your browser does not support inline PDF viewing. <a href="{{ base_path }}{{ exhibition.pdf }}">Download the PDF</a> instead.</p>
+      </iframe>
+    {% else %}
+      <div style="padding: 1.25rem 1.5rem; border: 1px dashed var(--global-border-color, #ccc); border-radius: 4px; color: var(--global-text-color-light, #666);">
+        <em>Exhibition PDF placeholder — upload <code>{{ exhibition.pdf | remove_first: '/' }}</code> to embed here.</em>
+      </div>
+    {% endif %}
+  </section>
+{% endfor %}
