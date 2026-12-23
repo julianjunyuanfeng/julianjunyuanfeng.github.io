@@ -11,7 +11,7 @@ redirect_from:
 # https://docs.google.com/document/d/<DOC_ID>/preview
 gdoc_embed_url: "https://docs.google.com/document/d/e/2PACX-1vQvjU3ny52dmLKLNGGycD_PB4Jgzm3Ms9GGeSQPDZE7j2rBEKFzQSIlKnCtftCwvQEQWp5_wSlaac2j/pub?embedded=true"
 # Optional: link for visitors to open the Google Doc directly in a new tab.
-gdoc_view_url: "https://docs.google.com/document/d/e/2PACX-1vQvjU3ny52dmLKLNGGycD_PB4Jgzm3Ms9GGeSQPDZE7j2rBEKFzQSIlKnCtftCwvQEQWp5_wSlaac2j/pub"
+gdoc_view_url: ""
 # Optional: fallback PDF link (e.g. "/files/cv.pdf").
 pdf_url: ""
 ---
