@@ -23,7 +23,7 @@ exhibitions:
 
 {% include base_path %}
 
-<p>Selected exhibitions.</p>
+<p>Selected solo exhibitions.</p>
 
 {% for exhibition in page.exhibitions %}
   {% assign pdf_file = site.static_files | where: "path", exhibition.pdf | first %}
