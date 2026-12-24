@@ -3,6 +3,7 @@ layout: single
 title: "CV"
 permalink: /cv/
 author_profile: true
+sitemap: true
 redirect_from:
   - /resume
 # Option 1 (recommended): In Google Docs, go to File -> Share -> Publish to web -> Embed,

@@ -292,6 +292,20 @@ defaults:
       layout: talk
       author_profile: true
       share: true
+  # Exclude unused template pages, talkmap, and direct PDF files from sitemap.xml
+  - scope:
+      path: "_pages"
+      type: pages
+    values:
+      sitemap: false
+  - scope:
+      path: "files"
+    values:
+      sitemap: false
+  - scope:
+      path: "talkmap"
+    values:
+      sitemap: false
 
 
 # Sass/SCSS
