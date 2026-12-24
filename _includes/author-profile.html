@@ -31,7 +31,7 @@
         <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>{{ author.employer }}</li>
       {% endif %}
       {% if author.uri %}
-        <li><a href="{{ author.uri }}"><img src="{{ base_path }}/images/brown-seal.svg" alt="" aria-hidden="true" style="width: 1.25em; height: 1.25em; object-fit: contain; vertical-align: -0.25em; margin-right: 0.45em; display: inline-block;" />Brown University</a></li>
+        <li><a href="{{ author.uri }}"><img src="{{ base_path }}/images/brown-logo.png" alt="" aria-hidden="true" style="width: 1.25em; height: 1.25em; object-fit: cover; border-radius: 2px; vertical-align: -0.22em; margin-right: 0.45em; display: inline-block;" />Brown University</a></li>
       {% endif %}
       {% if author.email %}
         {% if author.email contains "[[" %}
