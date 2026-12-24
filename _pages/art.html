@@ -30,13 +30,13 @@ exhibitions:
   {% assign pdf_file = site.static_files | where: "path", exhibition.pdf | first %}
   {% assign pdf_url = exhibition.pdf | replace: ' ', '%20' %}
   <section style="margin: 2rem 0;">
-    <h2 style="margin-bottom: 0.25rem; font-size: 1rem;">{{ exhibition.title }}</h2>
+    <h2 style="margin-bottom: 0.25rem; padding-bottom: 0; border-bottom: none; font-size: 1rem;">{{ exhibition.title }}</h2>
     {% assign has_venue = false %}
     {% if exhibition.venue and exhibition.venue != "" %}{% assign has_venue = true %}{% endif %}
     {% assign has_year = false %}
     {% if exhibition.year and exhibition.year != "" %}{% assign has_year = true %}{% endif %}
     {% if has_venue or has_year %}
-      <p style="margin-top: 0; font-size: 0.75rem; color: var(--global-text-color-light, #666);">
+      <p style="margin-top: 0; font-size: 0.8125rem;">
         {% if has_venue %}{{ exhibition.venue }}{% endif %}
         {% if has_venue and has_year %} &middot; {% endif %}
         {% if has_year %}{{ exhibition.year }}{% endif %}
@@ -60,4 +60,7 @@ exhibitions:
       </div>
     {% endif %}
   </section>
+  {% unless forloop.last %}
+    <hr style="border: 0; border-top: 1px solid var(--global-border-color, #d8d8d8); margin: 2rem 0;">
+  {% endunless %}
 {% endfor %}
