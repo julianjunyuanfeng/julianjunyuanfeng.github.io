@@ -203,6 +203,10 @@
   .visible-links {
     display: table;
 
+    @include breakpoint($large) {
+      margin: 0 auto;
+    }
+
     li {
       display: table-cell;
       vertical-align: middle;
@@ -210,6 +214,13 @@
       &:first-child {
         font-weight: bold;
         text-wrap: wrap;
+
+        @include breakpoint($large) {
+          position: absolute;
+          left: 0;
+          top: 50%;
+          transform: translateY(-50%);
+        }
 
         a {
           margin-left: 0;
