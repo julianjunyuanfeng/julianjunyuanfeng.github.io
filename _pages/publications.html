@@ -11,27 +11,49 @@ author_profile: true
 
 {% include base_path %}
 
-{% if site.publications.size == 0 %}
-  <p><em>Publications list is coming soon.</em></p>
-{% elsif site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<style>
+  .publications-columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    align-items: start;
+  }
+  .publications-column h2 {
+    margin-top: 0;
+    padding-bottom: 0.4em;
+    border-bottom: 1px solid var(--global-border-color);
+  }
+  @media (max-width: 768px) {
+    .publications-columns {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+  }
+</style>
 
+{% assign peer_reviewed = site.publications | where: "category", "peer_reviewed" | reverse %}
+{% assign public_writings = site.publications | where: "category", "public_writings" | reverse %}
 
+<div class="publications-columns">
+  <section class="publications-column">
+    <h2>Peer-Reviewed Publications</h2>
+    {% if peer_reviewed.size > 0 %}
+      {% for post in peer_reviewed %}
+        {% include archive-single.html %}
+      {% endfor %}
+    {% else %}
+      <p><em>Coming soon.</em></p>
+    {% endif %}
+  </section>
 
+  <section class="publications-column">
+    <h2>Public Writings</h2>
+    {% if public_writings.size > 0 %}
+      {% for post in public_writings %}
+        {% include archive-single.html %}
+      {% endfor %}
+    {% else %}
+      <p><em>Coming soon.</em></p>
+    {% endif %}
+  </section>
+</div>
