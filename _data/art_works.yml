@@ -300,7 +300,7 @@ images:
   - title: "Lil Gorby, the Marked One 小戈比"
     slug: "01-lil-gorby-the-marked-one"
     texts:
-      - "<em>Lil Gorby, the Marked One </em>小戈比, 2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>60 x 48 cm"
+      - "<em>Lil Gorby, the Marked One </em>小戈比, 2023<br>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>60 x 48 cm"
     images:
       - path: "/images/art/images/01-lil-gorby-the-marked-one/01.webp"
         w: 1600
@@ -312,7 +312,7 @@ images:
   - title: "Interrogation 审问"
     slug: "02-interrogation"
     texts:
-      - "<em>Interrogation </em>审问，2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>60 x 45 cm"
+      - "<em>Interrogation </em>审问，2023<br>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>60 x 45 cm"
     images:
       - path: "/images/art/images/02-interrogation/01.webp"
         w: 1600
@@ -324,7 +324,7 @@ images:
   - title: "Pathos Formula 1: Atonement 一级情念程式:弥罪"
     slug: "03-pathos-formula-1-atonement"
     texts:
-      - "<em>Pathos Formula 1: Atonement </em>一级情念程式:弥罪，2023<em><br></em>CG渲染，收藏级喷墨打印<br>CGI, archival inkjet print"
+      - "<em>Pathos Formula 1: Atonement </em>一级情念程式:弥罪，2023<br>CG渲染，收藏级喷墨打印<br>CGI, archival inkjet print"
       - "150 x 100 cm"
     images:
       - path: "/images/art/images/03-pathos-formula-1-atonement/01.webp"
@@ -349,7 +349,7 @@ images:
   - title: "Pathos Formula 1: Penitence 一级情念程式:忏悔"
     slug: "05-pathos-formula-1-penitence"
     texts:
-      - "<em>Pathos Formula 1: Penitence </em>一级情念程式:忏悔，2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print"
+      - "<em>Pathos Formula 1: Penitence </em>一级情念程式:忏悔，2023<br>CG渲染，收藏级喷墨打印 CGI, archival inkjet print"
       - "108 x 144 cm"
     images:
       - path: "/images/art/images/05-pathos-formula-1-penitence/01.webp"
@@ -362,7 +362,7 @@ images:
   - title: "Loner 孤僻者"
     slug: "06-loner"
     texts:
-      - "<em>Loner </em>孤僻者，2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>100 x 100 cm"
+      - "<em>Loner </em>孤僻者，2023<br>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>100 x 100 cm"
     images:
       - path: "/images/art/images/06-loner/01.webp"
         w: 1600
@@ -387,7 +387,7 @@ images:
   - title: "Nike Boy 耐克男孩"
     slug: "08-nike-boy"
     texts:
-      - "<em>Nike Boy </em>耐克男孩，2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>40 x 40 cm"
+      - "<em>Nike Boy </em>耐克男孩，2023<br>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>40 x 40 cm"
     images:
       - path: "/images/art/images/08-nike-boy/01.webp"
         w: 1600
@@ -399,7 +399,7 @@ images:
   - title: "Cradle 吊篮"
     slug: "09-cradle"
     texts:
-      - "<em>Cradle </em>吊篮，2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>60 x 48 cm"
+      - "<em>Cradle </em>吊篮，2023<br>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>60 x 48 cm"
     images:
       - path: "/images/art/images/09-cradle/01.webp"
         w: 1600
@@ -411,7 +411,7 @@ images:
   - title: "Purpura 紫癜"
     slug: "10-purpura"
     texts:
-      - "<em>Purpura </em>紫癜，2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>60 x 60 cm"
+      - "<em>Purpura </em>紫癜，2023<br>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>60 x 60 cm"
     images:
       - path: "/images/art/images/10-purpura/01.webp"
         w: 1600
@@ -423,7 +423,7 @@ images:
   - title: "Stone Skipping 打水漂"
     slug: "11-stone-skipping"
     texts:
-      - "<em>Stone Skipping </em>打水漂, 2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>60 x 40 cm"
+      - "<em>Stone Skipping </em>打水漂, 2023<br>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>60 x 40 cm"
     images:
       - path: "/images/art/images/11-stone-skipping/01.webp"
         w: 1600
