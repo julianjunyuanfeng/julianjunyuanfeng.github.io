@@ -38,7 +38,7 @@
   }
   .art-work__texts {
     margin: 0 0 0.9rem;
-    font-size: 0.78rem;
+    font-size: 0.75rem;
     line-height: 1.55;
     color: var(--global-text-color, #494e52);
   }
@@ -47,6 +47,9 @@
   }
   .art-work__texts p:last-child {
     margin-bottom: 0;
+  }
+  body {
+    overflow-x: clip;
   }
   .art-strip {
     position: relative;
@@ -84,11 +87,12 @@
     left: 0.4rem;
   }
   .art-strip__btn--next {
-    right: 0.4rem;
+    right: 1rem;
   }
   .art-strip__count {
     margin-top: 0.2rem;
-    font-size: 0.72rem;
+    padding-right: 1rem;
+    font-size: 0.75rem;
     color: var(--global-text-color-light, #666);
     text-align: right;
   }
@@ -101,6 +105,7 @@
     scroll-behavior: smooth;
     -webkit-overflow-scrolling: touch;
     padding-bottom: 0.5rem;
+    padding-right: 1.5rem;
     scrollbar-width: thin;
     scrollbar-color: #c8c8c8 transparent;
   }
@@ -140,7 +145,7 @@
   }
   .art-grid figcaption {
     margin-top: 0.3rem;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     color: var(--global-text-color, #494e52);
     line-height: 1.4;
   }

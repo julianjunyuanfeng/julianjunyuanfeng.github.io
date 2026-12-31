@@ -36,6 +36,16 @@
       wrap.appendChild(label);
 
       function sync() {
+        if (window.innerWidth > 768) {
+          wrap.style.width = '';
+          const left = wrap.getBoundingClientRect().left;
+          const avail = Math.floor(document.documentElement.clientWidth - left);
+          if (avail > wrap.offsetWidth) {
+            wrap.style.width = avail + 'px';
+          }
+        } else {
+          wrap.style.width = '';
+        }
         const overflow = grid.scrollWidth > grid.clientWidth + 2;
         prev.style.display = overflow ? '' : 'none';
         next.style.display = overflow ? '' : 'none';
