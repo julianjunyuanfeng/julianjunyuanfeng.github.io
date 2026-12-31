@@ -1,0 +1,482 @@
+# Auto-extracted verbatim from Notion art portfolio pages.
+
+objects:
+  - title: "Tinnitus 3000"
+    slug: "01-tinnitus-3000"
+    texts:
+      - "<em>Tinnitus 3000</em> 要你鸣3000"
+      - "Stereo sound installation, dimensions variable, looping 立体声音频装置，尺寸可变，循环"
+      - "The sound piece is a speculative fiction about the iconic drum break, Amen Break, a 6-second drum loop from The Winstons&#x27; 1969 B-side track, &quot;Amen, Brother.&quot; The drum loop rose to prominence in hip-hop and became a cornerstone for jungle and drum and bass music. The specific timbre, touch and timing of Amen Break made it versatile and recognizable, perfect for the late 20th-century boom of sample-based music. However, the ubiquity of Amen Break is also plagued by controversies of copyright/copyleft, ethics of sampling, and lack of compensation received by the original drummer, Gregory Coleman, who died homeless and anonymous. In the story set in a near future, a malicious copyright holding startup equipped with an advanced copyright-striking algorithm inadvertently eliminated all music sampling Amen Break and wiped it out of human collective memory. The short novel written by the artist (inspired by youtuber Tom Scott) is passed on to Suno AI to generate the vocal/rap part, and then remixed with instrumental tracks."
+      - "Tribute to: Gregory C. Coleman, drummer; Nate Harrison, artist; Tom Scott, youtuber"
+      - "该声音作品是一部关于经典鼓点片段“Amen Break”的推演性虚构。这个长约6秒钟的鼓点循环来自于跨种族美国乐队The Winstons 1969年发布的B面曲目《Amen, Brother》。Amen Break随后在嘻哈音乐中崭露头角，并成为Jungle和Drum and Bass音乐的基石。Amen Break独特的音色、触感和节奏使其具有极高的通用性和识别度，非常适用于20世纪末兴起的基于采样的电子音乐。然而，Amen Break的广泛传播也伴随着（反）版权和采样伦理的争议。原鼓手Gregory Coleman从未获得经济补偿，在无家可归和默默无闻的境地中离世。在设定于近未来的故事中，一家以大规模收购和积聚音乐版权为盈利模式的初创公司，通过向整个互联网释放有自主性的版权打击算法，意外地消除了所有采样Amen Break的音乐，最终将这个鼓点片段从人类的集体记忆中彻底抹去。艺术家写作的科幻短文（受视频博主Tom Scott启发）交由Suno AI生成了人声/说唱的部分，后与自制的器乐轨道重新混音。"
+      - "致敬：鼓手 Gregory C. Coleman；艺术家 Nate Harrison；视频博主 Tom Scott"
+    images:
+      - path: "/images/art/objects/01-tinnitus-3000/01.webp"
+        w: 1600
+        h: 1067
+      - path: "/images/art/objects/01-tinnitus-3000/02.webp"
+        w: 1600
+        h: 1066
+      - path: "/images/art/objects/01-tinnitus-3000/03.webp"
+        w: 328
+        h: 1600
+    videos: []
+  - title: "Judd in Uniform 穿制服的贾德"
+    slug: "02-judd-in-uniform"
+    texts: []
+    images:
+      - path: "/images/art/objects/02-judd-in-uniform/01.webp"
+        w: 1067
+        h: 1600
+      - path: "/images/art/objects/02-judd-in-uniform/02.webp"
+        w: 1200
+        h: 1600
+    videos: []
+  - title: "Head, Shoulders, Knees & Toes series 头、肩膀、膝盖和脚趾"
+    slug: "03-head-shoulders-knees-toes-series"
+    texts: []
+    images:
+      - path: "/images/art/objects/03-head-shoulders-knees-toes-series/01.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/03-head-shoulders-knees-toes-series/02.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/03-head-shoulders-knees-toes-series/03.webp"
+        w: 1600
+        h: 1067
+      - path: "/images/art/objects/03-head-shoulders-knees-toes-series/04.webp"
+        w: 1600
+        h: 1068
+      - path: "/images/art/objects/03-head-shoulders-knees-toes-series/05.webp"
+        w: 1067
+        h: 1600
+      - path: "/images/art/objects/03-head-shoulders-knees-toes-series/06.webp"
+        w: 1067
+        h: 1600
+      - path: "/images/art/objects/03-head-shoulders-knees-toes-series/07.webp"
+        w: 1067
+        h: 1600
+    videos: []
+  - title: "Jester’s Angst 丑角的忧惧"
+    slug: "04-jester-s-angst"
+    texts:
+      - "2022, 60 x 34 x 108 cm, Cotton fabric, beeswax, linseed oil, low-carbon steel, stainless steel, hare hide, leather"
+    images:
+      - path: "/images/art/objects/04-jester-s-angst/01.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/04-jester-s-angst/02.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/04-jester-s-angst/03.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/04-jester-s-angst/04.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/04-jester-s-angst/05.webp"
+        w: 1200
+        h: 1600
+    videos: []
+  - title: "The Wound Man 受伤者"
+    slug: "05-the-wound-man"
+    texts:
+      - "2022, 200 x 3 x 160 cm, Silver foil, silver sheets, aged copper, stainless steel insect pins, lacquer, acrylic paint, birchwood"
+    images:
+      - path: "/images/art/objects/05-the-wound-man/01.webp"
+        w: 1500
+        h: 1125
+      - path: "/images/art/objects/05-the-wound-man/02.webp"
+        w: 1500
+        h: 1125
+      - path: "/images/art/objects/05-the-wound-man/03.webp"
+        w: 1500
+        h: 1125
+      - path: "/images/art/objects/05-the-wound-man/04.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/05-the-wound-man/05.webp"
+        w: 1200
+        h: 1600
+    videos: []
+  - title: "Cheval de frise 拒马"
+    slug: "06-cheval-de-frise"
+    texts:
+      - "2022, 115 x 100 x 87cm, Steel angles, stainless steel clamps, custom-made drum set, tambourine"
+    images:
+      - path: "/images/art/objects/06-cheval-de-frise/01.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/06-cheval-de-frise/02.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/06-cheval-de-frise/03.webp"
+        w: 1500
+        h: 1125
+      - path: "/images/art/objects/06-cheval-de-frise/04.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/06-cheval-de-frise/05.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/06-cheval-de-frise/06.webp"
+        w: 1200
+        h: 1600
+    videos: []
+  - title: "Osteogenesis 成骨术"
+    slug: "07-osteogenesis"
+    texts:
+      - "<strong><em>Osteogenesis R </em></strong>成骨术 R"
+      - "2022, 96 x 38 x 50 cm, Titanium-tinted steel, buffalo fossil, goat tail bones, bovine bones"
+      - "<strong><em>Osteogenesis J </em></strong>成骨术 J"
+      - "2022, 102 x 47 x 22 cm, Titanium-tinted steel, buffalo tail hide, goat spine bones, golden pheasant feather"
+      - "<strong><em>Osteogenesis K </em></strong>成骨术 K"
+      - "2022, 117 x 62 x 49 cm, Titanium-tinted steel, buffalo fossil, goat spine bones, mink pelt"
+      - "<strong><em>Osteogenesis Y </em></strong>成骨术 Y"
+      - "2022, 96 x 36 x 39 cm, Titanium-tinted steel, buffalo fossil, goat spine bones, goat scapula"
+      - "<strong><em>Osteogenesis L </em></strong>成骨术 L"
+      - "2022, 91 x 41 x 17 cm, Titanium-tinted steel, buffalo mandible, goat spine bones, brachiopod fossils, limestone"
+    images:
+      - path: "/images/art/objects/07-osteogenesis/01.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/07-osteogenesis/02.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/07-osteogenesis/03.webp"
+        w: 1600
+        h: 1200
+      - path: "/images/art/objects/07-osteogenesis/04.webp"
+        w: 1600
+        h: 1200
+      - path: "/images/art/objects/07-osteogenesis/05.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/07-osteogenesis/06.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/07-osteogenesis/07.webp"
+        w: 1500
+        h: 1125
+      - path: "/images/art/objects/07-osteogenesis/08.webp"
+        w: 1500
+        h: 1125
+      - path: "/images/art/objects/07-osteogenesis/09.webp"
+        w: 1500
+        h: 1125
+      - path: "/images/art/objects/07-osteogenesis/10.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/07-osteogenesis/11.webp"
+        w: 1500
+        h: 1125
+      - path: "/images/art/objects/07-osteogenesis/12.webp"
+        w: 1500
+        h: 1125
+      - path: "/images/art/objects/07-osteogenesis/13.webp"
+        w: 1500
+        h: 1125
+      - path: "/images/art/objects/07-osteogenesis/14.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/07-osteogenesis/15.webp"
+        w: 1600
+        h: 1200
+      - path: "/images/art/objects/07-osteogenesis/16.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/07-osteogenesis/17.webp"
+        w: 1600
+        h: 1200
+      - path: "/images/art/objects/07-osteogenesis/18.webp"
+        w: 1600
+        h: 1200
+      - path: "/images/art/objects/07-osteogenesis/19.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/07-osteogenesis/20.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/07-osteogenesis/21.webp"
+        w: 1600
+        h: 1200
+      - path: "/images/art/objects/07-osteogenesis/22.webp"
+        w: 1600
+        h: 1200
+    videos: []
+  - title: "Wunderkammer 珍奇柜"
+    slug: "08-wunderkammer"
+    texts:
+      - "2022, 180 x 40 x 55 cm, Low-carbon steel, stainless steel, leather, necklace"
+    images:
+      - path: "/images/art/objects/08-wunderkammer/01.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/08-wunderkammer/02.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/08-wunderkammer/03.webp"
+        w: 1500
+        h: 1125
+      - path: "/images/art/objects/08-wunderkammer/04.webp"
+        w: 1500
+        h: 1125
+    videos: []
+  - title: "Spartans Tucked 斯巴达折叠"
+    slug: "09-spartans-tucked"
+    texts:
+      - "2022, 46 x 46 x 26 cm, Low-carbon steel, calf leather, cotton fabric, foam, galvanized iron, stainless steel, mineral oil"
+    images:
+      - path: "/images/art/objects/09-spartans-tucked/01.webp"
+        w: 1500
+        h: 1125
+      - path: "/images/art/objects/09-spartans-tucked/02.webp"
+        w: 1600
+        h: 1200
+      - path: "/images/art/objects/09-spartans-tucked/03.webp"
+        w: 1600
+        h: 1200
+      - path: "/images/art/objects/09-spartans-tucked/04.webp"
+        w: 1600
+        h: 1200
+      - path: "/images/art/objects/09-spartans-tucked/05.webp"
+        w: 1200
+        h: 1600
+    videos: []
+  - title: "Public Enemies 公敌"
+    slug: "10-public-enemies"
+    texts:
+      - "2022, 190 x 58 x 53 cm, Fiberglass, freshwater pearls, cement texture paint"
+    images:
+      - path: "/images/art/objects/10-public-enemies/01.webp"
+        w: 1500
+        h: 1215
+      - path: "/images/art/objects/10-public-enemies/02.webp"
+        w: 1500
+        h: 1125
+      - path: "/images/art/objects/10-public-enemies/03.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/10-public-enemies/04.webp"
+        w: 1500
+        h: 1125
+      - path: "/images/art/objects/10-public-enemies/05.webp"
+        w: 1200
+        h: 1600
+    videos: []
+  - title: "Testudo Formation 龟甲阵型"
+    slug: "11-testudo-formation"
+    texts:
+      - "2022, 68 x 19 x 144 cm, Low-carbon steel, stainless steel, cowhide leather, mineral oil"
+    images:
+      - path: "/images/art/objects/11-testudo-formation/01.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/11-testudo-formation/02.webp"
+        w: 1200
+        h: 1600
+    videos: []
+  - title: "Breakwater #4 弱波石 #4"
+    slug: "12-breakwater-4-4"
+    texts:
+      - "2022, 145 x 145 x 130 cm, Fiberglass, cement texture paint, electric air pump, anti-bedsore air mattress"
+    images:
+      - path: "/images/art/objects/12-breakwater-4-4/01.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/12-breakwater-4-4/02.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/12-breakwater-4-4/03.webp"
+        w: 1200
+        h: 1600
+      - path: "/images/art/objects/12-breakwater-4-4/04.webp"
+        w: 1200
+        h: 1600
+    videos: []
+
+images:
+  - title: "Lil Gorby, the Marked One 小戈比"
+    slug: "01-lil-gorby-the-marked-one"
+    texts:
+      - "<em>Lil Gorby, the Marked One </em>小戈比, 2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>60 x 48 cm"
+    images:
+      - path: "/images/art/images/01-lil-gorby-the-marked-one/01.webp"
+        w: 1600
+        h: 1067
+      - path: "/images/art/images/01-lil-gorby-the-marked-one/02.webp"
+        w: 1600
+        h: 1280
+    videos: []
+  - title: "Interrogation 审问"
+    slug: "02-interrogation"
+    texts:
+      - "<em>Interrogation </em>审问，2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>60 x 45 cm"
+    images:
+      - path: "/images/art/images/02-interrogation/01.webp"
+        w: 1600
+        h: 1067
+      - path: "/images/art/images/02-interrogation/02.webp"
+        w: 1080
+        h: 1440
+    videos: []
+  - title: "Pathos Formula 1: Atonement 一级情念程式:弥罪"
+    slug: "03-pathos-formula-1-atonement"
+    texts:
+      - "<em>Pathos Formula 1: Atonement </em>一级情念程式:弥罪，2023<em><br></em>CG渲染，收藏级喷墨打印<br>CGI, archival inkjet print"
+      - "150 x 100 cm"
+    images:
+      - path: "/images/art/images/03-pathos-formula-1-atonement/01.webp"
+        w: 1600
+        h: 1067
+      - path: "/images/art/images/03-pathos-formula-1-atonement/02.webp"
+        w: 1600
+        h: 1067
+    videos: []
+  - title: "Pathos Formula 1: Angst 一级情念程式:忧惧"
+    slug: "04-pathos-formula-1-angst"
+    texts:
+      - "<em>Pathos Formula 1: Angst </em>一级情念程式:忧惧，2023<br>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>144 x 108 cm"
+    images:
+      - path: "/images/art/images/04-pathos-formula-1-angst/01.webp"
+        w: 1600
+        h: 1067
+      - path: "/images/art/images/04-pathos-formula-1-angst/02.webp"
+        w: 1440
+        h: 1080
+    videos: []
+  - title: "Pathos Formula 1: Penitence 一级情念程式:忏悔"
+    slug: "05-pathos-formula-1-penitence"
+    texts:
+      - "<em>Pathos Formula 1: Penitence </em>一级情念程式:忏悔，2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print"
+      - "108 x 144 cm"
+    images:
+      - path: "/images/art/images/05-pathos-formula-1-penitence/01.webp"
+        w: 1600
+        h: 1067
+      - path: "/images/art/images/05-pathos-formula-1-penitence/02.webp"
+        w: 1200
+        h: 1600
+    videos: []
+  - title: "Loner 孤僻者"
+    slug: "06-loner"
+    texts:
+      - "<em>Loner </em>孤僻者，2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>100 x 100 cm"
+    images:
+      - path: "/images/art/images/06-loner/01.webp"
+        w: 1600
+        h: 1067
+      - path: "/images/art/images/06-loner/02.webp"
+        w: 1080
+        h: 1080
+    videos: []
+  - title: "Minerva's Drone Crashes at Dusk 密涅瓦的无人机在⻩昏时坠落"
+    slug: "07-minerva-s-drone-crashes-at-dusk"
+    texts:
+      - "Minerva&#x27;s Drone Crashes at Dusk 密涅瓦的无人机在⻩昏时坠落，2023"
+      - "CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>40 x 40 cm"
+    images:
+      - path: "/images/art/images/07-minerva-s-drone-crashes-at-dusk/01.webp"
+        w: 1600
+        h: 1067
+      - path: "/images/art/images/07-minerva-s-drone-crashes-at-dusk/02.webp"
+        w: 1080
+        h: 1080
+    videos: []
+  - title: "Nike Boy 耐克男孩"
+    slug: "08-nike-boy"
+    texts:
+      - "<em>Nike Boy </em>耐克男孩，2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>40 x 40 cm"
+    images:
+      - path: "/images/art/images/08-nike-boy/01.webp"
+        w: 1600
+        h: 1067
+      - path: "/images/art/images/08-nike-boy/02.webp"
+        w: 1080
+        h: 1080
+    videos: []
+  - title: "Cradle 吊篮"
+    slug: "09-cradle"
+    texts:
+      - "<em>Cradle </em>吊篮，2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>60 x 48 cm"
+    images:
+      - path: "/images/art/images/09-cradle/01.webp"
+        w: 1600
+        h: 1060
+      - path: "/images/art/images/09-cradle/02.webp"
+        w: 1440
+        h: 1080
+    videos: []
+  - title: "Purpura 紫癜"
+    slug: "10-purpura"
+    texts:
+      - "<em>Purpura </em>紫癜，2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>60 x 60 cm"
+    images:
+      - path: "/images/art/images/10-purpura/01.webp"
+        w: 1600
+        h: 1067
+      - path: "/images/art/images/10-purpura/02.webp"
+        w: 1080
+        h: 1080
+    videos: []
+  - title: "Stone Skipping 打水漂"
+    slug: "11-stone-skipping"
+    texts:
+      - "<em>Stone Skipping </em>打水漂, 2023<em><br></em>CG渲染，收藏级喷墨打印 CGI, archival inkjet print<br>60 x 40 cm"
+    images:
+      - path: "/images/art/images/11-stone-skipping/01.webp"
+        w: 1600
+        h: 1067
+      - path: "/images/art/images/11-stone-skipping/02.webp"
+        w: 1600
+        h: 1067
+    videos: []
+  - title: "What a Great Place to Put a Data Center 数据中心的完美选址"
+    slug: "12-what-a-great-place-to-put-a-data-center"
+    texts:
+      - "2022<br>游戏引擎渲染、LED灯箱<br>Game-engine rendered image, LED light box, alluminum 150 x18 x 66(h) cm"
+    images:
+      - path: "/images/art/images/12-what-a-great-place-to-put-a-data-center/01.webp"
+        w: 1600
+        h: 1067
+    videos: []
+  - title: "Goblin in Breton’s Room 哥布林在布勒东的房间"
+    slug: "13-goblin-in-breton-s-room"
+    texts:
+      - "<em>Goblin in Breton’s Room</em> 哥布林在布勒东的房间, 2022"
+      - "CG渲染、绵纸数码打印、凡士林、颜料 CGI, digital print on Ilford Textured Cotton Rag, Vaseline, pigment<br>160 x 120cm"
+      - "《哥布林在布勒东的房间》是一幅CG渲染的静态图像。众所周知，超现实主义运动受非西方艺术特别是非洲撒哈拉以南各民族的仪式性物件影响甚大。旗手人物布勒东（Andre Breton）对非西方艺术与工艺品的痴迷在他堆满藏品的书房中可见一斑。而哥布林这一形象常常在流行文化、奇幻文学和电子游戏中成为他者和亚人类主体的方便替身。在布勒东房间中大快朵颐的哥布林，让人联想到“食人”这一意象是如何被非西方现代主义激进调用的——一如巴西现代主义者奥斯瓦尔·德·安得烈（Oswald de Andrade）的《食人族宣言》和墨西哥壁画家迭戈·里维拉（Diego Rivera）惊世骇俗地宣称自己曾食过人肉。"
+    images:
+      - path: "/images/art/images/13-goblin-in-breton-s-room/01.webp"
+        w: 1600
+        h: 1067
+      - path: "/images/art/images/13-goblin-in-breton-s-room/02.webp"
+        w: 1600
+        h: 1200
+    videos: []
+
+video:
+  - title: "Air Rage 空怒, 2023"
+    slug: "01-air-rage-2023"
+    texts:
+      - "HD video, sound, color, 2’01’’"
+      - "An empirical study finds out that ‘air rage,’ violent or disruptive behavior of either passengers or crew members during flight, can be exacerbated by the design of the physical environment. Inequality on airplanes—that is, the presence of a first class cabin and the way of boarding—correlates with the frequency of air rage incidents. The physical environment which is designed to foreground inequality can generally foster anti-social behaviors."
+      - "一项实证研究发现，“空怒”，即乘客或机组人员在飞机飞行过程中的暴力和失控行为，会因物理环境的设计而加剧。飞机上的不平等——头等舱的存在和乘客的登机方式——与“空怒”事件的频次相关。为凸显不平等而设计的物理环境通常会助长反社会行为。"
+    images:
+      - path: "/images/art/video/01-air-rage-2023/01.webp"
+        w: 1600
+        h: 900
+    videos:
+      - url: "https://dai.ly/k4vUVjuZxbmSowzQKQt"
+        embed_url: "https://geo.dailymotion.com/player.html?video=k4vUVjuZxbmSowzQKQt"
+  - title: "Der Bau, 2023"
+    slug: "02-der-bau-2023"
+    texts:
+      - "HD video, sound, 7’56’’"
+      - "“地底世界之旅”作为比较神话学里最为基础的“神话素”（mytheme）之一，反复出现于古今中外不同时期的本土信仰与神话体系中。生活于地上世界的主人翁到地下或阴间执行某项任务，而后又返还地面。任务的内容可以是寻回珍视之人或物，也可以是为了获得隐秘的灵知与启示。冯骏原半静态半运动的CG影像《Der Bau》（2023年）聚焦于一场前往北极世界种子银行的虚构旅行。这个建立于永久冻土中的地堡凝聚了科学共同体之力，作为天然冰库而贮藏着人类农作物的种子与基因样本。在大灾变后，两位主人翁踏上了一场注定是徒劳的下行之旅。"
+      - "As one of the most fundamental mythemes in comparative mythology, the &quot;journey to the underworld&quot; recurs, in one form or another, in indigenous beliefs and mythological systems around the world. A protagonist who lives in the surface world travels to the underworld as part of a quest and subsequently returns. The quest may be to retrieve a cherished person or object, or to seek hidden knowledge and revelation. Julian Junyuan Feng’s semi-still, semi-moving CG animation <em>Der Bau</em> (2023) focuses on a fictional journey to the Global Seed Vault, located in the Arctic region. The bunker-like structure built in the permafrost is a collective effort of the scientific community and offers itself as a natural fridge to store seeds and genetic samples of human-domesticated plants. In the aftermath of catastrophes, the two protagonists embark on a <em>katabasis</em> that is destined to be futile."
+    images: []
+    videos:
+      - url: "https://dai.ly/k6PWw4sn3XD6brAZlCK"
+        embed_url: "https://geo.dailymotion.com/player.html?video=k6PWw4sn3XD6brAZlCK"

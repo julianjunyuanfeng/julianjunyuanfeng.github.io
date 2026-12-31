@@ -1,0 +1,53 @@
+---
+layout: single
+title: "Video — Art"
+permalink: /art/video/
+author_profile: true
+sitemap: true
+---
+
+{% include base_path %}
+{% include art-subnav.html %}
+
+{% for work in site.data.art_works.video %}
+<section class="art-work" id="{{ work.slug }}">
+  <h2 class="art-work__title">{{ work.title }}</h2>
+  {% for vid in work.videos %}
+    <div class="art-video-wrap">
+      <iframe
+        src="{{ vid.embed_url }}"
+        title="{{ work.title | escape }}"
+        allow="autoplay; fullscreen; picture-in-picture; web-share"
+        allowfullscreen
+        loading="lazy">
+      </iframe>
+    </div>
+  {% endfor %}
+  {% if work.images.size > 0 %}
+    <div class="art-grid art-grid--single" style="margin-bottom: 0.9rem;">
+      {% for img in work.images %}
+        <figure>
+          <img
+            src="{{ base_path }}{{ img.path }}"
+            alt="{{ work.title | escape }}"
+            width="{{ img.w }}"
+            height="{{ img.h }}"
+            loading="lazy" />
+          {% if img.caption and img.caption != "" %}
+            <figcaption>{{ img.caption }}</figcaption>
+          {% endif %}
+        </figure>
+      {% endfor %}
+    </div>
+  {% endif %}
+  {% if work.texts.size > 0 %}
+    <div class="art-work__texts">
+      {% for t in work.texts %}
+        <p>{{ t }}</p>
+      {% endfor %}
+    </div>
+  {% endif %}
+</section>
+{% endfor %}
+
+{% include art-lightbox.html %}
