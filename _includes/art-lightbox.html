@@ -6,6 +6,54 @@
 </div>
 <script>
   (function () {
+    // Horizontal single-row strip controls for multi-image works
+    document.querySelectorAll('.art-grid:not(.art-grid--single)').forEach((grid) => {
+      const count = grid.querySelectorAll('figure').length;
+      if (count <= 1) return;
+      const wrap = document.createElement('div');
+      wrap.className = 'art-strip';
+      grid.parentNode.insertBefore(wrap, grid);
+      wrap.appendChild(grid);
+
+      const prev = document.createElement('button');
+      prev.type = 'button';
+      prev.className = 'art-strip__btn art-strip__btn--prev';
+      prev.setAttribute('aria-label', 'Scroll left');
+      prev.innerHTML = '&#8249;';
+
+      const next = document.createElement('button');
+      next.type = 'button';
+      next.className = 'art-strip__btn art-strip__btn--next';
+      next.setAttribute('aria-label', 'Scroll right');
+      next.innerHTML = '&#8250;';
+
+      const label = document.createElement('div');
+      label.className = 'art-strip__count';
+      label.textContent = count + ' images · scroll →';
+
+      wrap.appendChild(prev);
+      wrap.appendChild(next);
+      wrap.appendChild(label);
+
+      function sync() {
+        const overflow = grid.scrollWidth > grid.clientWidth + 2;
+        prev.style.display = overflow ? '' : 'none';
+        next.style.display = overflow ? '' : 'none';
+        label.style.display = overflow ? '' : 'none';
+        if (overflow) {
+          prev.disabled = grid.scrollLeft <= 2;
+          next.disabled = grid.scrollLeft + grid.clientWidth >= grid.scrollWidth - 2;
+        }
+      }
+      prev.addEventListener('click', () => grid.scrollBy({ left: -Math.max(260, grid.clientWidth * 0.75), behavior: 'smooth' }));
+      next.addEventListener('click', () => grid.scrollBy({ left: Math.max(260, grid.clientWidth * 0.75), behavior: 'smooth' }));
+      grid.addEventListener('scroll', sync, { passive: true });
+      window.addEventListener('resize', sync);
+      grid.querySelectorAll('img').forEach((im) => im.addEventListener('load', sync, { once: true }));
+      sync();
+    });
+
+    // Click-to-zoom lightbox
     const imgs = Array.from(document.querySelectorAll('.art-grid img'));
     if (!imgs.length) return;
     const lb = document.getElementById('art-lightbox');
